@@ -1,6 +1,6 @@
 [submodule "tools/degnlib"]
 	path = tools/degnlib
-	url = https://bitbucket.org/Degnbol/degnlib
+	url = https://github.com/degnbol/degnlib.git
 [submodule "tools/ESP"]
 	path = tools/ESP
 	url = https://github.com/AlexanderKroll/ESP

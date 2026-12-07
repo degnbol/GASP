@@ -38,4 +38,9 @@ The main randomforest train and test script is `src/randomforest.py`.
   by modifying `$PATH` and `$PYTHONPATH` to easily access code. Assuming zsh this can 
   done by running `./PATHS.sh >> ~/.zshrc` or by copy-pasting the output of 
   `./PATHS.sh` to somewhere in `~/.zshrc`.
+- Any bitbucket issue (`tools/degnlib`):
+  ```sh
+  git config --global url.https://github.com/degnbol/degnlib.insteadOf https://bitbucket.org/Degnbol/degnlib
+  git submodule update --init
+  ```
 
